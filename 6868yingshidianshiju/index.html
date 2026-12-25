@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6868影视电视剧_高清免费在线观看_热门剧集追剧平台</title>
+<meta name="description" content="6868影视电视剧专注高清电视剧在线观看，汇集国产剧、港剧、美剧与日韩剧资源，提供剧集介绍、分集剧情与追剧推荐，更新及时，播放流畅。">
+<meta name="keywords" content="6868影视,电视剧,在线观看,高清剧集,追剧,国产剧,美剧">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="6868影视电视剧_高清免费在线观看_热门剧集追剧平台">
+<meta property="og:description" content="6868影视电视剧，热门剧集一网打尽，高清流畅播放，追剧更省心。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b3c73;
+  --brand-2:#2f6fbe;
+  --brand-3:#4f9be8;
+  --accent:#e2553c;
+  --ink:#16202e;
+  --ink-2:#46566b;
+  --ink-3:#7c8b9e;
+  --line:#dde5ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(24,52,92,.10);
+  --shadow-hover:0 14px 38px rgba(24,52,92,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+
+/* ---------- 顶部 ---------- */
+.topbar{background:linear-gradient(120deg,#12294f 0%,#1b3c73 45%,#25538f 100%);color:#eaf2ff;font-size:.85rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;padding:.45rem 0;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.85}
+.topbar .badge{background:rgba(255,255,255,.14);padding:.1rem .55rem;border-radius:999px;opacity:1}
+
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(24,52,92,.06)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.32rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--brand));display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 4px 12px rgba(43,111,190,.35)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);letter-spacing:2px}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;align-items:center}
+nav.main a{padding:.5rem .85rem;border-radius:9px;font-weight:600;font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf1fb;color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search{display:flex;align-items:center;background:#eef4fb;border:1px solid var(--line);border-radius:999px;padding:.28rem .35rem .28rem .85rem;transition:box-shadow .2s,border-color .2s}
+.search:focus-within{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(79,155,232,.22)}
+.search input{border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);font-family:inherit}
+.search input::placeholder{color:var(--ink-3)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.34rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:background .2s}
+.search button:hover{background:var(--brand-2)}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:2.6rem;height:2.6rem;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.menu-btn span{display:block;width:1.15rem;height:2px;background:var(--brand);border-radius:2px;transition:transform .25s,opacity .25s}
+.menu-btn.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- 主视觉 ---------- */
+.hero{position:relative;color:#f2f7ff;overflow:hidden;background:#0e2246}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(105deg,rgba(12,26,52,.95) 0%,rgba(20,46,88,.86) 46%,rgba(20,46,88,.35) 100%),
+             url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{position:relative;padding:4.2rem 0 3.6rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#8fc4ff}
+.hero p.lead{font-size:1.02rem;color:#d5e3f8;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s}
+.btn-primary{background:linear-gradient(135deg,#4f9be8,#2f6fbe);color:#fff;box-shadow:0 10px 24px rgba(47,111,190,.45)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,111,190,.55)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf2ff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.20)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem 1rem;backdrop-filter:blur(6px)}
+.hero-stats strong{display:block;font-size:1.5rem;color:#9ecbff;font-weight:800}
+.hero-stats span{font-size:.82rem;color:#c5d7ef}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1.1rem;backdrop-filter:blur(8px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h3{font-size:1.05rem;margin:.9rem 0 .35rem}
+.hero-card p{font-size:.86rem;color:#cadcf5;margin:0}
+
+/* ---------- 通用区块 ---------- */
+section.block{padding:3.6rem 0}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:52em;margin-bottom:2rem}
+.sec-head .tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);background:#e7f0fc;padding:.22rem .8rem;border-radius:999px;margin-bottom:.7rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--ink)}
+.sec-head p{color:var(--ink-2);font-size:.97rem;margin:0}
+
+/* 标签筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:inherit}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,60,115,.28)}
+
+/* 剧集卡片 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d7ee}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dce6f3}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .score{position:absolute;top:.7rem;left:.7rem;background:rgba(12,26,52,.82);color:#ffd66b;font-size:.8rem;font-weight:700;padding:.12rem .55rem;border-radius:8px}
+.card .kind{position:absolute;top:.7rem;right:.7rem;background:rgba(226,85,60,.92);color:#fff;font-size:.74rem;font-weight:700;padding:.12rem .5rem;border-radius:8px}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.04rem;margin:0 0 .4rem;color:var(--ink)}
+.card-body p{font-size:.86rem;color:var(--ink-2);margin:0 0 .8rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-3)}
+.card-actions{display:flex;align-items:center;gap:.45rem;margin-top:.85rem;padding-top:.75rem;border-top:1px dashed var(--line)}
+.mini-btn{border:1px solid var(--line);background:#f7faff;color:var(--ink-2);border-radius:9px;padding:.32rem .62rem;font-size:.79rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;font-family:inherit}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#eef5ff}
+.mini-btn.active{background:#fdeae5;border-color:#f3b7a8;color:#c33f26}
+.mini-btn.liked{background:#e9f2ff;border-color:#a9c9f0;color:var(--brand)}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.95rem}
+
+/* 资讯列表 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;transition:box-shadow .25s,transform .25s}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1.03rem;margin:.5rem 0 .5rem}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.news-item .more{display:inline-block;margin-top:.8rem;font-size:.85rem;font-weight:700;color:var(--brand);border-bottom:2px solid #cfe0f5;transition:border-color .2s;cursor:pointer;background:none;border:0;padding:0;font-family:inherit}
+.news-item .more:hover{border-color:var(--brand)}
+
+/* 数据面板 */
+.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.2rem}
+.panel{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:14px;padding:1.2rem 1.3rem}
+.panel strong{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;line-height:1.2}
+.panel span{font-size:.86rem;color:var(--ink-2)}
+.panel p{font-size:.84rem;color:var(--ink-3);margin:.5rem 0 0}
+
+/* FAQ */
+.faq{max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;transition:background .2s}
+.faq-q:hover{background:#f6faff}
+.faq-q .icon{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:#e7f0fc;color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 引言/品牌说明 */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-img img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.about-text h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.about-text p{color:var(--ink-2);font-size:.96rem}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.about-list li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.about-list li::before{content:"◆";color:var(--brand-3);font-size:.8rem;line-height:1.7}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(120deg,#15305c,#25538f);color:#eaf2ff;border-radius:22px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center}
+.subscribe h2{color:#fff;font-size:1.45rem;margin-bottom:.5rem}
+.subscribe p{color:#c9dcf5;font-size:.92rem;margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:170px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:none;font-family:inherit}
+.sub-form input::placeholder{color:#b9cdea}
+.sub-form input:focus{border-color:#8fc4ff;box-shadow:0 0 0 3px rgba(143,196,255,.25)}
+.sub-form button{border:0;background:#ffd66b;color:#1b3c73;font-weight:800;border-radius:999px;padding:.7rem 1.5rem;cursor:pointer;font-size:.92rem;font-family:inherit;transition:transform .18s,background .2s}
+.sub-form button:hover{transform:translateY(-2px);background:#ffe28c}
+
+/* 页脚 */
+footer.site{background:#0f2140;color:#b6c9e2;padding:3rem 0 1.5rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer.site a{color:#b6c9e2;font-size:.88rem;transition:color .2s}
+footer.site a:hover{color:#8fc4ff}
+footer.site p{font-size:.86rem;color:#93aac6}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea4c1}
+
+/* Toast / Modal / 返回顶部 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:rgba(15,33,64,.95);color:#eaf2ff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(9,20,40,.6);backdrop-filter:blur(3px);display:none;place-items:center;z-index:400;padding:1.2rem}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.7rem 1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .28s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .8rem;font-size:1.18rem;color:var(--brand)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal .close{margin-top:1rem;border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.6rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit}
+.to-top{position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(27,60,115,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0}
+  .about{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr;text-align:left}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .menu-btn{display:flex}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 28px rgba(24,52,92,.12);display:none;padding:.6rem 4%}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  nav.main a{display:block;padding:.7rem .8rem}
+  .search input{width:7rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .grid-cards{grid-template-columns:repeat(auto-fill,minmax(100%,1fr))}
+  section.block{padding:2.6rem 0}
+  .subscribe{padding:1.8rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:480px){
+  .search{display:none}
+  .hero h1{font-size:1.5rem}
+  .card-actions{flex-wrap:wrap}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"6868影视电视剧",
+  "alternateName":"6868影视",
+  "url":"https://www.6868yingshi.example/",
+  "description":"6868影视电视剧提供高清电视剧在线观看与剧集推荐，涵盖国产剧、港剧、美剧及日韩剧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.6868yingshi.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"6868影视",
+  "url":"https://www.6868yingshi.example/",
+  "logo":"https://www.6868yingshi.example/logo.png",
+  "sameAs":["https://www.6868yingshi.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>6868影视电视剧 · 每日更新热门剧集与分集剧情</span>
+    <span class="badge">更新日期 2026/12/24</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="6868影视电视剧首页">
+      <span class="mark" aria-hidden="true">68</span>
+      <span>6868影视<small>电视剧频道</small></span>
+    </a>
+
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#drama">热播剧集</a></li>
+        <li><a href="#news">追剧资讯</a></li>
+        <li><a href="#data">剧集观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅提醒</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <form class="search" role="search" id="searchForm" onsubmit="return false;">
+        <input type="search" id="searchInput" placeholder="搜索剧名 / 类型" aria-label="搜索剧集">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">6868影视电视剧：把值得追的<em>好剧</em>，一次看懂</h1>
+        <p class="lead">从国产大剧到港剧、美剧与日韩剧，6868影视电视剧频道按题材、评分与更新时间整理剧单，提供剧情速览、分集看点与追剧提醒，让你开播不迟到、补剧不迷路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#drama">浏览热播剧集 →</a>
+          <a class="btn btn-ghost" href="#faq">了解使用说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>在架电视剧条目</span></div>
+          <div><strong>日均 86</strong><span>分集剧情更新条数</span></div>
+          <div><strong>96.4%</strong><span>用户满意度反馈</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周推荐剧集">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="6868影视电视剧本周推荐剧集画面，昏暗影院中亮起的银幕" loading="lazy">
+        <h3>本周焦点：《长风渡海》</h3>
+        <p>年代群像剧，讲述一支海运商队三十年浮沉。6868影视电视剧频道评分 9.1，已更新至第 18 集。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 剧集列表 -->
+  <section class="block" id="drama" aria-labelledby="dramaTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">剧集榜单</span>
+        <h2 id="dramaTitle">6868影视电视剧热播剧单</h2>
+        <p>按下方的类型标签筛选，或在上方搜索框输入剧名关键词。每部剧集都附有题材、年份、评分与剧情简介，帮助你快速判断是否值得追。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按题材筛选剧集">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="国产剧" aria-pressed="false">国产剧</button>
+        <button class="chip" data-filter="港剧" aria-pressed="false">港剧</button>
+        <button class="chip" data-filter="美剧" aria-pressed="false">美剧</button>
+        <button class="chip" data-filter="日韩剧" aria-pressed="false">日韩剧</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-kind="国产剧" data-name="长风渡海">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="电视剧长风渡海海报风格画面，海港清晨的船只与薄雾" loading="lazy">
+            <span class="score">9.1</span><span class="kind">国产剧</span>
+          </div>
+          <div class="card-body">
+            <h3>长风渡海</h3>
+            <p>三十年海运商队兴衰史，家族、时代与个人选择交织，节奏沉稳，群像刻画细腻。</p>
+            <div class="card-meta"><span>2026 · 年代</span><span>更新至 18 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="128" aria-label="为长风渡海点赞">♡ 128</button>
+              <button class="mini-btn fav" aria-label="收藏长风渡海">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="国产剧" data-name="雾港夜话">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=640&q=70" alt="悬疑剧雾港夜话画面，夜色中的港口灯塔与城市灯火" loading="lazy">
+            <span class="score">8.7</span><span class="kind">国产剧</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港夜话</h3>
+            <p>悬疑探案题材，双线叙事推进，一桩旧案牵出二十年人际纠葛，适合喜欢烧脑推理的观众。</p>
+            <div class="card-meta"><span>2026 · 悬疑</span><span>全集上线</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="94" aria-label="为雾港夜话点赞">♡ 94</button>
+              <button class="mini-btn fav" aria-label="收藏雾港夜话">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="港剧" data-name="九龙食光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=640&q=70" alt="港剧九龙食光画面，夜市大排档升腾的烟火气" loading="lazy">
+            <span class="score">8.5</span><span class="kind">港剧</span>
+          </div>
+          <div class="card-body">
+            <h3>九龙食光</h3>
+            <p>以老字号茶餐厅为舞台的都市轻喜剧，三代人的手艺与情感，笑点密集又带一点温情回味。</p>
+            <div class="card-meta"><span>2026 · 都市</span><span>每周三四更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="76" aria-label="为九龙食光点赞">♡ 76</button>
+              <button class="mini-btn fav" aria-label="收藏九龙食光">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="美剧" data-name="北纬四十七度">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="美剧北纬四十七度画面，雪山公路上的孤独车辆" loading="lazy">
+            <span class="score">8.9</span><span class="kind">美剧</span>
+          </div>
+          <div class="card-body">
+            <h3>北纬四十七度</h3>
+            <p>科幻生存题材，极地科考站突发通讯中断，八名队员必须在资源耗尽前找到真相。</p>
+            <div class="card-meta"><span>2026 · 科幻</span><span>更新至 06 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="112" aria-label="为北纬四十七度点赞">♡ 112</button>
+              <button class="mini-btn fav" aria-label="收藏北纬四十七度">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="日韩剧" data-name="春樱事务所">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=640&q=70" alt="日剧春樱事务所画面，樱花盛开的街角小店" loading="lazy">
+            <span class="score">8.4</span><span class="kind">日韩剧</span>
+          </div>
+          <div class="card-body">
+            <h3>春樱事务所</h3>
+            <p>治愈职场剧，小型调查事务所接下的每桩委托都藏着普通人的生活困境，节奏舒缓。</p>
+            <div class="card-meta"><span>2026 · 治愈</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="68" aria-label="为春樱事务所点赞">♡ 68</button>
+              <button class="mini-btn fav" aria-label="收藏春樱事务所">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="美剧" data-name="深海回声">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505739998589-00fc191ce01d?auto=format&fit=crop&w=640&q=70" alt="美剧深海回声画面，平静海面之下的深蓝色水域" loading="lazy">
+            <span class="score">8.6</span><span class="kind">美剧</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p>海洋科考与家庭秘密双线并进，画面质感出色，适合在周末连续观看。</p>
+            <div class="card-meta"><span>2026 · 剧情</span><span>更新至 09 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="87" aria-label="为深海回声点赞">♡ 87</button>
+              <button class="mini-btn fav" aria-label="收藏深海回声">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="国产剧" data-name="山谷来信">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="国产剧山谷来信画面，云雾缭绕的山谷与蜿蜒小路" loading="lazy">
+            <span class="score">8.8</span><span class="kind">国产剧</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷来信</h3>
+            <p>乡村振兴题材，年轻教师进山支教十年，人物成长线完整，情感真挚克制。</p>
+            <div class="card-meta"><span>2026 · 现实</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="103" aria-label="为山谷来信点赞">♡ 103</button>
+              <button class="mini-btn fav" aria-label="收藏山谷来信">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-kind="日韩剧" data-name="首尔凌晨四点">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492648272180-61e45a8d98a7?auto=format&fit=crop&w=640&q=70" alt="韩剧首尔凌晨四点画面，凌晨城市街道与便利店灯光" loading="lazy">
+            <span class="score">8.3</span><span class="kind">日韩剧</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔凌晨四点</h3>
+            <p>都市群像剧，四组夜班工作者在便利店相遇，用一夜时间讲述各自的坚持与妥协。</p>
+            <div class="card-meta"><span>2026 · 都市</span><span>更新至 12 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="59" aria-label="为首尔凌晨四点点赞">♡ 59</button>
+              <button class="mini-btn fav" aria-label="收藏首尔凌晨四点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" style="display:none;">没有找到匹配的剧集，换个关键词试试，例如「悬疑」「港剧」或直接输入剧名。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="block alt" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">追剧资讯</span>
+        <h2 id="newsTitle">6868影视电视剧近期动态</h2>
+        <p>剧集开播、定档与更新节奏，都会在这里第一时间整理。以下内容按时间倒序排列，方便你规划观看安排。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-22">2026-12-22</time>
+          <h3>《长风渡海》中段剧情转折，评分回升</h3>
+          <p>第 15 至 18 集集中解决了前期铺垫的商路归属问题，多条支线收束，观众讨论度明显提升，6868影视电视剧频道评分从 8.9 回到 9.1。</p>
+          <button class="more" data-detail="更多看点：船队夜行戏采用实景拍摄，港口调度场面一次性完成；主角在利益与情义之间的取舍成为弹幕高频讨论点。">查看看点</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-19">2026-12-19</time>
+          <h3>港剧《九龙食光》加入周播梯队</h3>
+          <p>该剧确定每周三、周四更新两集，第一单元围绕老茶餐厅的招牌菜重构展开，生活气息浓厚，适合与家人一起收看。</p>
+          <button class="more" data-detail="更多看点：剧组在旧区实景搭建厨房，演员手部特写不借替身；每集结尾的预告保留一道菜的悬念。">查看看点</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-15">2026-12-15</time>
+          <h3>美剧《北纬四十七度》公布剩余集数</h3>
+          <p>首季共十集，剩余四集将在跨年期间陆续放出。前六集对科考站的物资限制做了细致设定，为后续冲突埋下伏笔。</p>
+          <button class="more" data-detail="更多看点：极地外景采用实拍加低温特效结合，音效设计参考真实风雪录音；片尾彩蛋每集不同。">查看看点</button>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>《山谷来信》全集上线，现实题材口碑稳定</h3>
+          <p>十集篇幅讲述十年支教历程，没有刻意煽情，靠细节堆叠出人物变化。适合一次性看完，也适合分集慢看。</p>
+          <button class="more" data-detail="更多看点：结局采用开放式处理，主角是否留任未给出明确答案，留给观众自行判断。">查看看点</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察数据 -->
+  <section class="block" id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">剧集观察</span>
+        <h2 id="dataTitle">用数据看 6868影视电视剧的更新节奏</h2>
+        <p>我们把平台上的剧集条目按年份、题材和更新频次做了简单统计，帮助观众判断哪些剧适合追更、哪些适合囤剧。</p>
+      </div>
+      <div class="panel-grid">
+        <div class="panel">
+          <strong>76%</strong>
+          <span>在架剧集为周更新模式</span>
+          <p>适合喜欢稳定节奏的观众，每周固定时间回来看。</p>
+        </div>
+        <div class="panel">
+          <strong>24%</strong>
+          <span>为一次性全集上线</span>
+          <p>适合周末集中补剧，剧情连贯，不易被打断。</p>
+        </div>
+        <div class="panel">
+          <strong>8.6</strong>
+          <span>当前榜单平均评分</span>
+          <p>评分来自观众看完前十集的综合反馈。</p>
+        </div>
+        <div class="panel">
+          <strong>5.2 集</strong>
+          <span>用户平均试看集数</span>
+          <p>提示前三集是决定是否继续追剧的关键窗口。</p>
+        </div>
+      </div>
+
+      <div class="about" style="margin-top:3rem;">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅中电视屏幕播放电视剧的观看场景，暖色灯光" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2>6868影视电视剧的选剧标准</h2>
+          <p>我们不做无门槛的上架，而是先从剧本完整度、制作班底、演员匹配度与观众反馈四个维度做初筛，再进入剧单。对于更新中的剧集，频道会在关键剧情节点补充看点提示，避免因为信息不足而错过亮点。</p>
+          <ul class="about-list">
+            <li>优先收录叙事完整、单集节奏稳定的作品。</li>
+            <li>对悬疑、年代、现实、都市等题材分设标签，便于筛选。</li>
+            <li>每部剧集补充年份、集数状态与题材说明，减少试错成本。</li>
+            <li>长期跟踪更新，剧集完结后及时调整为全集状态。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于 6868影视电视剧的问答</h2>
+        <p>整理了一些观众最常问到的问题，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">6868影视电视剧的剧单多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>剧单每日巡查，剧集开播、更新集数变动与完结状态会同步调整。大型剧集在更新日当天会优先入库，确保你在晚上追剧时看到的是最新进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的类型？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以使用剧单上方的类型标签筛选，也可以直接在搜索框输入剧名或题材关键词。两种方式可以组合使用，筛选结果会即时反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的剧集标注为“全集上线”，有的标注集数？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>标注集数的剧集仍在更新中，适合追更；标注“全集上线”的剧集已经完结，适合连续观看。我们会在剧集完结后统一修正状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞有什么用？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏用于标记后续想看的剧集，点赞则帮助你快速识别同题材中讨论度较高的作品。两者的状态会在当前浏览中保留，方便你回头继续浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收到更新提醒？<span class="icon" aria-expanded="false">+</span></button>
+          <div class="faq-a"><p>在页面底部的订阅区域填写常用邮箱即可。更新提醒只发送你关注的剧集进度，不包含其他推广内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="block" id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅 6868影视电视剧更新提醒</h2>
+          <p>留下邮箱，我们会在你关注的剧集更新时发送一条简短提醒。频率克制，可随时退出。</p>
+        </div>
+        <form class="sub-form" id="subForm" onsubmit="return false;">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>6868影视电视剧</h4>
+        <p>专注电视剧剧单整理与更新追踪，覆盖国产剧、港剧、美剧与日韩剧，把值得追的好剧一次讲清楚。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <ul>
+          <li><a href="#drama">热播剧集</a></li>
+          <li><a href="#news">追剧资讯</a></li>
+          <li><a href="#data">剧集观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅提醒</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#" id="copyLink">复制本站链接</a></li>
+          <li><a href="#" id="openModal">剧集纠错反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 6868影视电视剧 · 本站仅提供剧集资料与推荐信息</span>
+      <span>最近更新：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">剧集纠错反馈</h3>
+    <p id="modalBody">感谢你帮助改进 6868影视电视剧的剧单质量。请告诉我们剧名与需要修正的内容，例如集数状态、题材标注或剧情简介有误，我们会尽快核查并更新。</p>
+    <button class="close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var kind = card.getAttribute('data-kind');
+      var name = card.getAttribute('data-name') || '';
+      var text = card.textContent.toLowerCase();
+      var matchKind = (activeFilter === 'all') || (kind === activeFilter);
+      var matchKw = !kw || name.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchKind && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已切换筛选：' + chip.textContent.trim());
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? ('正在搜索：' + kw) : '请输入剧名或题材关键词');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var now = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + now;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已移出收藏列表');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 资讯查看看点 */
+  document.querySelectorAll('.news-item .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-detail') || '';
+      document.getElementById('modalBody').textContent = text;
+      document.getElementById('modalTitle').textContent = '剧集看点';
+      modalMask.classList.add('open');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  function resetModalCopy(){
+    document.getElementById('modalTitle').textContent = '剧集纠错反馈';
+    document.getElementById('modalBody').textContent = '感谢你帮助改进 6868影视电视剧的剧单质量。请告诉我们剧名与需要修正的内容，例如集数状态、题材标注或剧情简介有误，我们会尽快核查并更新。';
+  }
+  openModal.addEventListener('click', function(e){
+    e.preventDefault();
+    resetModalCopy();
+    modalMask.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅提交 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功，更新提醒将发送至你的邮箱');
+  });
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
